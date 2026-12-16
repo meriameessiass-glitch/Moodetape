@@ -6,7 +6,7 @@ select titre , artiste from morceaux;
  select mood from playlistes;
  select distinct genre from morceaux;
 
- 
+
 --  Niveau 2 Filtrer 
  select*from morceaux
      where genre='Rap';
@@ -40,3 +40,17 @@ select *from morceaux
  limit 5;
 select *from morceaux 
   order by annee desc;
+
+--   Niveau 4 Calcule
+select count(playliste_id) from morceaux
+    where playliste_id=2;
+ select sum(duree)/60 from morceaux;
+ select sum(nombre_ecoute) as nombre_totale_ecoutes from morceaux;
+select max(duree) as duree_max, min(duree) as duree_min from morceaux;
+select max(duree) from morceaux;
+ select min(duree)from morceaux;
+select sum(duree)/count(*)/60
+     from morceaux;
+ select sum(duree)/count(*)
+    from morceaux;
+
