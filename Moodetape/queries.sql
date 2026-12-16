@@ -54,3 +54,13 @@ select sum(duree)/count(*)/60
  select sum(duree)/count(*)
     from morceaux;
 
+-- Niveau 5 --Regroupement
+select genre , count(*) from morceaux  group by genre;
+select artiste , sum(nombre_ecoute) as total from morceaux
+    -> group by artiste
+    -> order by total;
+select genre ,count(*) as nombre from morceaux group by genre having nombre>=3;
+ select playliste_id , count(*) from morceaux group by playliste_id;
+ select playliste_id , count(*) as total from morceaux group by playliste_id having total>=4;
+ select playliste_id , count(*) as total from morceaux group by playliste_id having total>=5;
+
