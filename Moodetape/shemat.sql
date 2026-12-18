@@ -1,3 +1,4 @@
+create DATABASE Moodtape;
 use Moodtape ;
  create table playlistes(
     id int auto_increment primary key,
